@@ -14,3 +14,5 @@ Each entry is one line in the format `YYYY-MM-DD · <64-character SHA-256>`.
 2026-11-20 · 551b87ff3dfffec388b15f0440539f6f80df9d890b0d275a7a873acecfc13efd
 
 2026-11-27 · ad4028ef6aafe507e0fa5ee0dd9cd979cd8ea49f724c841ceb45675df02db1f4
+
+2026-12-04 · c07dcf08cdd3bd3ad07ae6cb968434b4cfb22486db187a43541e3c66e6d3eb1e
